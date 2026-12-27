@@ -7,10 +7,16 @@ somewhere between assignments i got a little obsessed with optimizing my own lif
 ### stuff i made for myself lately
 
 - **xrncal** · my calendar, lunar dates included
-- **xrnikey** · a vietnamese + english keyboard for linux
+- **xrnmail** · all my mail in one place, a few times a day instead of all day
+- **xrnkey** · a vietnamese + english keyboard for linux, and one for my phone
+- **xrnrule** · do the habit first, then the phone unlocks
+- **xrnloop** · the habits, on the phone and the laptop
+- **xrnwal** · where did my money actually go
 - **xrntube** · youtube minus the channels i don't want
-- **xrnsocial** · social media with the doomscroll bits switched off
+- **xrnsoc** · social media with the doomscroll bits switched off
 - **xrnmoni** · where did my day actually go
+- **xrnsheet** · a photo of sheet music in, notes i can play and fix out
+- **xrnzic** · a youtube music player for the laptop and the phone, forked from limusic
 - **xrnhome** · what's in the fridge and what needs restocking
 - **xrnchips** · poker night without the chips
 - **instacover** · a little "day N" cover every morning
@@ -18,8 +24,6 @@ somewhere between assignments i got a little obsessed with optimizing my own lif
 ### before all that
 
 notebooks, models and coursework from my data science days at USTH: CaloCam (food segmentation from photos), bioactivity prediction with siamese nets, and stock forecasting with ARIMA and LSTMs.
-
-![Son's GitHub stats](https://github-readme-stats.vercel.app/api?username=Xernnn&theme=vue-dark&show_icons=true&hide_border=true&count_private=true)
 
 **currently:** probably building another app instead of doing the thing the last app was supposed to help with.
 
